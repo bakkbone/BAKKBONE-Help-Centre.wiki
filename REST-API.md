@@ -64,7 +64,7 @@ Form-encoded bodies (`application/x-www-form-urlencoded` or `multipart/form-data
 | `autorespond` | | Default `true`. Send the auto-response. |
 | `alert` | | Default `true`. Alert agents. |
 | `attachments` | | See below |
-| *custom field name* | | Any [[custom field|Custom Fields]] by its variable name |
+| *custom field name* | | Any [custom field](Custom-Fields) by its variable name |
 
 Required custom fields aren't enforced through the API, so existing forms keep working when you add a field. Routing still goes through help topics, [[Ticket Filters]] and add-ons, any of which can reject the ticket.
 

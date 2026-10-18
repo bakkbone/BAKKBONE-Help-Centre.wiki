@@ -10,6 +10,8 @@ Add-ons add features without editing the help desk's own files, so updating BAKK
 
 For small visual changes you don't need an add-on – see [[Customising]].
 
+Add-ons must be GPL-licensed – see [Licensing](#licensing).
+
 **Quickest start:** copy `addons/hello-world/`, rename the folder and change `name` in `addon.json`. Don't edit the example in place; updates ship a fresh copy of it. The full developer guide is also in `ADDONS.md` in the repository.
 
 ## 1. Layout
@@ -216,4 +218,12 @@ Add-ons have full access to the help desk and database. Only install ones you wr
 
 ## Licensing
 
-BAKKBONE Help Centre is licensed under GPL-3.0-or-later, and add-ons run as part of it. If you distribute an add-on, make sure its licence is compatible with the GPL. See [[License]].
+Add-ons must be licensed under the GNU General Public License, version 3 or later (`GPL-3.0-or-later`), the same licence as BAKKBONE Help Centre. Add-ons run inside the help desk and use its classes, hooks and templates, so they're treated as part of it.
+
+When you distribute an add-on:
+
+- include the GPL licence text (a `LICENSE` file in the add-on's folder);
+- make the source available to everyone you give the add-on to – for a PHP add-on, shipping the folder as-is does this;
+- check that any libraries you bundle are GPL-compatible.
+
+See [[License]].

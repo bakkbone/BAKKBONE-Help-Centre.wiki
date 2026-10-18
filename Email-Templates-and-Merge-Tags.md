@@ -46,7 +46,7 @@ Merge tags are written `%{name}` and work in email templates, canned responses a
 | `%{ticket.sla}` | SLA plan |
 | `%{ticket.staff_url}` | Link to the ticket in the agent panel |
 | `%{ticket.client_url}` | Link to the ticket in the portal |
-| `%{ticket.field.NAME}` | A [[custom field|Custom Fields]] value |
+| `%{ticket.field.NAME}` | A [custom field](Custom-Fields) value |
 
 ### People
 

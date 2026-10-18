@@ -26,7 +26,7 @@
 | Two-factor authentication | ✅ TOTP, built in |
 | Mobile-responsive portals | ✅ Both portals |
 | Multi-language | ✅ Language packs, including right-to-left |
-| Plugins | ✅ [[Add-ons|Add-on Development]] with hooks, pages, settings and tables |
+| Plugins | ✅ [Add-ons](Add-on-Development) with hooks, pages, settings and tables |
 | Webhooks | ✅ Not available in osTicket core |
 | Dashboard and statistics | ✅ Overview dashboard plus CSV export |
 

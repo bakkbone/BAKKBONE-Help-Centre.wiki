@@ -20,9 +20,13 @@ These keep their own licences:
 | [PHPMailer](https://github.com/PHPMailer/PHPMailer) | Downloaded on first load into `storage/lib/` | LGPL-2.1 |
 | [HTML Purifier](http://htmlpurifier.org/) | Downloaded on first load into `storage/lib/` | LGPL-2.1 |
 
-## Add-ons and customisations
+## Add-ons
 
-Add-ons, language packs and files in `custom/` are loaded and run as part of BAKKBONE Help Centre. If you distribute any of them, make sure the licence you choose is compatible with the GPL.
+Add-ons must be licensed under the GNU General Public License, version 3 or later, the same as BAKKBONE Help Centre. They run inside the help desk and are treated as part of it. See [Add-on Development](Add-on-Development#licensing) for what that means when you share one.
+
+## Language packs and customisations
+
+Language packs and files in `custom/` are loaded as part of BAKKBONE Help Centre. Packs contributed to the project for inclusion in a release are licensed under GPL-3.0-or-later. If you distribute your own pack or customisations separately, make sure the licence you choose is compatible with the GPL.
 
 ## Trademarks
 
